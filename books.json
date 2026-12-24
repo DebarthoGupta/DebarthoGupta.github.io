@@ -29,9 +29,19 @@
       "description": "The complete Hindi edition (हिंदी): answers to 185 harmful misreadings of Islam, using only the Quran and sound hadith.",
       "language": "Hindi",
       "pdf": "books/185-misinterpretations/185-Misinterpretations-in-Islam-Hindi.pdf",
-      "size": "21 MB",
+      "size": "22 MB",
       "cover": "books/185-misinterpretations/cover-hindi.jpg",
       "read_online": "books/185-misinterpretations-hindi/index.html"
+    },
+    {
+      "title": "185 Misinterpretations in Islam (Bengali)",
+      "author": "Debartho Gupta",
+      "description": "The complete Bengali edition (বাংলা): answers to 185 harmful misreadings of Islam, using only the Quran and sound hadith.",
+      "language": "Bengali",
+      "pdf": "books/185-misinterpretations/185-Misinterpretations-in-Islam-Bengali.pdf",
+      "size": "22 MB",
+      "cover": "books/185-misinterpretations/cover-bengali.jpg",
+      "read_online": "books/185-misinterpretations-bengali/index.html"
     }
   ]
 }

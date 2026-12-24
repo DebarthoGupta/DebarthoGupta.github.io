@@ -2,7 +2,7 @@
     @page{size:A4;margin:19mm 16mm 17mm 16mm}
     html{background:#fff}
     body{font-family:'NDeva','NSans';font-size:10.4pt;line-height:1.6;color:#2a2418;margin:0}
-    h1,h2,h3,h4,.badge,th,.lbl,.tierhead,h1.h2x,h1.h3x{font-family:'NDeva','NSans'}
+    h1,h2,h1.h2x,h3,h1.h3x,h4,.badge,th,.lbl,.tierhead{font-family:'NDeva','NSans'}
     a{color:inherit;text-decoration:none}
 
     /* page frame, repeated on every page */
@@ -126,12 +126,13 @@
     .ar.had::before{content:'۞ من السنة النبوية ۞'}
     .ar.q{border-top:1.2pt double #b08a2e;border-bottom:1.2pt double #b08a2e;border-left:0.6pt solid #d9bf73;border-right:0.6pt solid #d9bf73;border-radius:1.2mm}
     .ar.had{border-left:0.6pt dashed #d9bf73;border-right:0.6pt dashed #d9bf73;border-radius:1.2mm}
-    .sband{page-break-before:always;break-before:page} .obj > .q{break-after:avoid;page-break-after:avoid} .obj .a,.story p,li,.ar,.ar .vtr{orphans:3;widows:3} .kg{break-inside:auto} .kg > :first-child:not(.ar):not(.obj):not(ul):not(ol){break-after:avoid;page-break-after:avoid} .lbl,h2,h3,.sth,h1.h2x,h1.h3x{break-after:avoid;page-break-after:avoid} .imprint{page-break-after:always;height:240mm;display:flex;flex-direction:column;justify-content:space-between;padding-top:12mm} .imprint h3,.imprint h1.h3x{color:#0f4a3a;font-size:11pt;margin:0 0 1.5mm} .imprint .impn p{text-align:justify;margin:0 0 6mm;font-size:10pt} .imprint .impc{text-align:center;font-size:8.6pt;color:#4a4a3a} .imprint .impc p{margin:0 0 1.4mm} .imprint .impc p:first-of-type{font-weight:700;color:#0f4a3a;font-size:10pt} .ar .vtr .rwfn{display:block;font-style:normal;font-size:7.4pt;line-height:1.3;color:#5a5a48;margin-top:0.4mm} [dir=rtl] .ar .vtr .rwfn,.ar .vtr[dir=rtl] .rwfn{font-size:7.8pt;line-height:1.9} .ar .vtr[dir=rtl] .bgn{line-height:1.8} .ar .vtr .bgn{display:block;font-style:normal;font-size:7.8pt;color:#7a6a45;margin-top:0.5mm} .ar .vtr .bgn a{color:#08342a;text-decoration:none} .evplain .bgn{display:block;font-size:7.8pt;color:#7a6a45} .evplain .bgn a{color:#08342a;text-decoration:none}
+    .sband{page-break-before:always;break-before:page} .obj > .q{break-after:avoid;page-break-after:avoid} .obj .a,.story p,li,.ar,.ar .vtr{orphans:3;widows:3} .kg{break-inside:auto} .kg > :first-child:not(.ar):not(.obj):not(ul):not(ol){break-after:avoid;page-break-after:avoid} .lbl,h2,h1.h2x,h3,h1.h3x,.sth{break-after:avoid;page-break-after:avoid} .imprint{page-break-after:always;height:240mm;display:flex;flex-direction:column;justify-content:space-between;padding-top:12mm} .imprint h3,.imprint h1.h3x{color:#0f4a3a;font-size:11pt;margin:0 0 1.5mm} .imprint .impn p{text-align:justify;margin:0 0 6mm;font-size:10pt} .imprint .impc{text-align:center;font-size:8.6pt;color:#4a4a3a} .imprint .impc p{margin:0 0 1.4mm} .imprint .impc p:first-of-type{font-weight:700;color:#0f4a3a;font-size:10pt} .ar .vtr .rwfn{display:block;font-style:normal;font-size:7.4pt;line-height:1.3;color:#5a5a48;margin-top:0.4mm} [dir=rtl] .ar .vtr .rwfn,.ar .vtr[dir=rtl] .rwfn{font-size:7.8pt;line-height:1.9} .ar .vtr[dir=rtl] .bgn{line-height:1.8} .ar .vtr .bgn{display:block;font-style:normal;font-size:7.8pt;color:#7a6a45;margin-top:0.5mm} .ar .vtr .bgn a{color:#08342a;text-decoration:none} .evplain .bgn{display:block;font-size:7.8pt;color:#7a6a45} .evplain .bgn a{color:#08342a;text-decoration:none}
     .story p{text-align:justify;margin:0 0 2mm} .story .stin{font-style:italic;color:#08342a} .sth{display:flex;align-items:center;gap:2.5mm;margin:5mm 0 1.5mm;border-bottom:0.8pt solid #b08a2e;padding-bottom:1mm} .sth h3,.sth h1.h3x{margin:0;color:#0f4a3a;font-size:12.5pt;flex:1} .yrs{color:#7a6a45;font-size:8.6pt;font-style:italic;white-space:nowrap}
     .rk tr.sty td:first-child{border-inline-start:3.5pt solid #08342a} .rk tr.ph.sty td:first-child{border-inline-start:none} li.cont .pn0{display:inline-block;width:7.4mm} .obj.fl{page-break-inside:auto;break-inside:auto} .obj.fl > .a:empty{display:none} .obj.fl > .a + .a{padding-top:0.6mm} .kg + ol.prem, .kg + ol.proof, .kg + ul.ang{margin-top:0}
     .endorn{text-align:center;margin:3mm 0 6mm} .endorn svg{display:inline-block}
     .tierhead .kicker{font-family:'NDeva','NSans'}
     
+ol{list-style-type:devanagari}
 /* ---- screen layout for the website ---- */
 @page{margin:0}
 html{background:#efe8d6}
