@@ -2,7 +2,7 @@
     @page{size:A4;margin:19mm 16mm 17mm 16mm}
     html{background:#fff}
     body{font-family:'EBG','NSerif';font-size:10.7pt;line-height:1.42;color:#2a2418;margin:0}
-    h1,h2,h3,h4,.badge,th,.lbl,.tierhead{font-family:'NSans'}
+    h1,h2,h3,h4,.badge,th,.lbl,.tierhead,h1.h2x,h1.h3x{font-family:'NSans'}
     a{color:inherit;text-decoration:none}
 
     /* page frame, repeated on every page */
@@ -31,10 +31,16 @@
     .divider{text-align:center;margin:3mm 0} .divider svg{display:inline-block}
 
     /* section headings */
-    h2.sec{font-family:'Amiri','NSerif';font-size:21pt;color:#0f4a3a;text-align:center;margin:0 0 1mm;page-break-before:always;font-weight:700}
-    h2.sec + .divider{margin-top:0;margin-bottom:5mm}
-    h3{font-family:'Amiri','NSerif';color:#0f4a3a;font-size:14.5pt;margin:6mm 0 2mm;border-bottom:0.8pt solid #d9bf73;padding-bottom:1mm}
-    h3::before{content:'۞ ';font-family:'Amiri';color:#b08a2e}
+    h2.sec,
+
+    /* section headings */
+    h1.h2x.sec{font-family:'Amiri','NSerif';font-size:21pt;color:#0f4a3a;text-align:center;margin:0 0 1mm;page-break-before:always;font-weight:700}
+    h2.sec + .divider,
+    h1.h2x.sec + .divider{margin-top:0;margin-bottom:5mm}
+    h3,
+    h1.h3x{font-family:'Amiri','NSerif';color:#0f4a3a;font-size:14.5pt;margin:6mm 0 2mm;border-bottom:0.8pt solid #d9bf73;padding-bottom:1mm}
+    h3::before,
+    h1.h3x::before{content:'۞ ';font-family:'Amiri';color:#b08a2e}
 
     .ax td{vertical-align:top;padding:1.6mm 2.5mm;border-bottom:0.6pt solid #e5d9b6} .ax td:first-child{font-weight:700;color:#0f4a3a;white-space:nowrap}
     table{border-collapse:collapse;width:100%}
@@ -54,14 +60,16 @@
     .tierhead .in{position:relative;text-align:center;width:110mm;margin-top:18mm}
     .tierhead .num{display:block;margin:0 auto 5mm}
     .tierhead .kicker{font-size:10pt;letter-spacing:0.3em;text-transform:uppercase;color:#b08a2e;font-weight:700}
-    .tierhead h2{font-family:'Amiri','NSerif';margin:2mm 0 2mm;font-size:24pt;color:#0f4a3a;line-height:1.2}
+    .tierhead h2,
+    .tierhead h1.h2x{font-family:'Amiri','NSerif';margin:2mm 0 2mm;font-size:24pt;color:#0f4a3a;line-height:1.2}
     .tierhead p{margin:3mm 0 0;font-size:11pt;font-style:italic;color:#4a4232}
 
     /* items */
     .item{margin:0 0 6mm;padding-top:1mm}
     .item + .item{border-top:0}
     .ih{display:flex;gap:3mm;align-items:center;margin-bottom:1mm;page-break-after:avoid}
-    .ih h3{margin:0;font-size:14pt;flex:1;border:0;padding:0;line-height:1.25} .ih h3::before{content:none}
+    .ih h3,
+    .ih h1.h3x{margin:0;font-size:14pt;flex:1;border:0;padding:0;line-height:1.25} .ih h3::before, .ih h1.h3x::before{content:none}
     .med{flex:none}
     .badge{font-size:7pt;padding:0.6mm 2.2mm;font-weight:700;white-space:nowrap;letter-spacing:0.12em;border:0.8pt solid;border-radius:1mm}
     .b-settled{color:#0f4a3a;border-color:#b08a2e;background:#fff9e6}
@@ -108,11 +116,13 @@
     
     .sband{width:160mm;min-height:13mm;margin:0 auto 1mm;background-size:100% 100%;background-repeat:no-repeat;display:flex;align-items:center;justify-content:center;
         padding:2.2mm 16mm;box-sizing:border-box;page-break-before:always;page-break-after:avoid}
-    .sband h2.secb{margin:0;font-family:'Amiri','NSerif';font-weight:700;font-size:17pt;color:#fbf6e9;text-align:center;line-height:1.15}
+    .sband h2.secb,
+    .sband h1.h2x.secb{margin:0;font-family:'Amiri','NSerif';font-weight:700;font-size:17pt;color:#fbf6e9;text-align:center;line-height:1.15}
     .sband + .divider{margin-top:1mm;margin-bottom:5mm}
     .strip{text-align:center;margin:0 0 1.5mm} .strip svg{display:inline-block}
     .ih{border-bottom:1pt solid #b08a2e;padding-bottom:1.6mm;margin-bottom:2mm!important}
-    .ih h3{font-size:15pt!important;color:#0f4a3a}
+    .ih h3,
+    .ih h1.h3x{font-size:15pt!important;color:#0f4a3a}
     .lbl{display:flex;align-items:center;gap:2mm;color:#b08a2e;margin:3.6mm 0 1.2mm}
     .lbl::before{content:none!important}
     .lbl .st{width:3.2mm;height:3.2mm;flex:none}
@@ -125,8 +135,8 @@
     .ar.had::before{content:'۞ من السنة النبوية ۞'}
     .ar.q{border-top:1.2pt double #b08a2e;border-bottom:1.2pt double #b08a2e;border-left:0.6pt solid #d9bf73;border-right:0.6pt solid #d9bf73;border-radius:1.2mm}
     .ar.had{border-left:0.6pt dashed #d9bf73;border-right:0.6pt dashed #d9bf73;border-radius:1.2mm}
-    .sband{page-break-before:always;break-before:page} .obj > .q{break-after:avoid;page-break-after:avoid} .obj .a,.story p,li,.ar,.ar .vtr{orphans:3;widows:3} .kg{break-inside:auto} .kg > :first-child:not(.ar):not(.obj):not(ul):not(ol){break-after:avoid;page-break-after:avoid} .lbl,h2,h3,.sth{break-after:avoid;page-break-after:avoid} .imprint{page-break-after:always;height:240mm;display:flex;flex-direction:column;justify-content:space-between;padding-top:12mm} .imprint h3{color:#0f4a3a;font-size:11pt;margin:0 0 1.5mm} .imprint .impn p{text-align:justify;margin:0 0 6mm;font-size:10pt} .imprint .impc{text-align:center;font-size:8.6pt;color:#4a4a3a} .imprint .impc p{margin:0 0 1.4mm} .imprint .impc p:first-of-type{font-weight:700;color:#0f4a3a;font-size:10pt} .ar .vtr .rwfn{display:block;font-style:normal;font-size:7.4pt;line-height:1.3;color:#5a5a48;margin-top:0.4mm} .ar .vtr .bgn{display:block;font-style:normal;font-size:7.8pt;color:#7a6a45;margin-top:0.5mm} .ar .vtr .bgn a{color:#08342a;text-decoration:none} .evplain .bgn{display:block;font-size:7.8pt;color:#7a6a45} .evplain .bgn a{color:#08342a;text-decoration:none}
-    .story p{text-align:justify;margin:0 0 2mm} .story .stin{font-style:italic;color:#08342a} .sth{display:flex;align-items:center;gap:2.5mm;margin:5mm 0 1.5mm;border-bottom:0.8pt solid #b08a2e;padding-bottom:1mm} .sth h3{margin:0;color:#0f4a3a;font-size:12.5pt;flex:1} .yrs{color:#7a6a45;font-size:8.6pt;font-style:italic;white-space:nowrap}
+    .sband{page-break-before:always;break-before:page} .obj > .q{break-after:avoid;page-break-after:avoid} .obj .a,.story p,li,.ar,.ar .vtr{orphans:3;widows:3} .kg{break-inside:auto} .kg > :first-child:not(.ar):not(.obj):not(ul):not(ol){break-after:avoid;page-break-after:avoid} .lbl,h2,h3,.sth,h1.h2x,h1.h3x{break-after:avoid;page-break-after:avoid} .imprint{page-break-after:always;height:240mm;display:flex;flex-direction:column;justify-content:space-between;padding-top:12mm} .imprint h3, .imprint h1.h3x{color:#0f4a3a;font-size:11pt;margin:0 0 1.5mm} .imprint .impn p{text-align:justify;margin:0 0 6mm;font-size:10pt} .imprint .impc{text-align:center;font-size:8.6pt;color:#4a4a3a} .imprint .impc p{margin:0 0 1.4mm} .imprint .impc p:first-of-type{font-weight:700;color:#0f4a3a;font-size:10pt} .ar .vtr .rwfn{display:block;font-style:normal;font-size:7.4pt;line-height:1.3;color:#5a5a48;margin-top:0.4mm} .ar .vtr .bgn{display:block;font-style:normal;font-size:7.8pt;color:#7a6a45;margin-top:0.5mm} .ar .vtr .bgn a{color:#08342a;text-decoration:none} .evplain .bgn{display:block;font-size:7.8pt;color:#7a6a45} .evplain .bgn a{color:#08342a;text-decoration:none}
+    .story p{text-align:justify;margin:0 0 2mm} .story .stin{font-style:italic;color:#08342a} .sth{display:flex;align-items:center;gap:2.5mm;margin:5mm 0 1.5mm;border-bottom:0.8pt solid #b08a2e;padding-bottom:1mm} .sth h3, .sth h1.h3x{margin:0;color:#0f4a3a;font-size:12.5pt;flex:1} .yrs{color:#7a6a45;font-size:8.6pt;font-style:italic;white-space:nowrap}
     .rk tr.sty td:first-child{border-inline-start:3.5pt solid #08342a} .rk tr.ph.sty td:first-child{border-inline-start:none} li.cont .pn0{display:inline-block;width:7.4mm} .obj.fl{page-break-inside:auto;break-inside:auto} .obj.fl > .a:empty{display:none} .obj.fl > .a + .a{padding-top:0.6mm} .kg + ol.prem, .kg + ol.proof, .kg + ul.ang{margin-top:0}
     .endorn{text-align:center;margin:3mm 0 6mm} .endorn svg{display:inline-block}
     .tierhead .kicker{font-family:'NSans'}
@@ -158,6 +168,8 @@ footer.site a{color:#0f4a3a}
 @media (max-width:640px){
  body{padding:0 12px 40px} nav.site{margin:0 -12px 14px;padding:8px 12px}
  .ar{font-size:12pt!important;padding:0.6mm 2mm} .hero h1{font-size:24px}
- .tierhead{height:auto!important;background:#f4ecd4;border:2px solid #b08a2e;border-radius:14px;padding:22px 12px} .tierhead svg.arch{display:none} .sband{width:auto!important;background-image:none!important;background:#0f4a3a!important;border:2px solid #b08a2e;border-radius:10px;padding:10px 12px!important;height:auto!important;min-height:0!important} .sband h2.secb{font-size:18px!important;white-space:normal!important;padding:0!important;margin:0!important;text-align:center;position:static!important;transform:none!important;width:auto!important}
+ .tierhead{height:auto!important;background:#f4ecd4;border:2px solid #b08a2e;border-radius:14px;padding:22px 12px} .tierhead svg.arch{display:none} .sband{width:auto!important;background-image:none!important;background:#0f4a3a!important;border:2px solid #b08a2e;border-radius:10px;padding:10px 12px!important;height:auto!important;min-height:0!important} .sband h2.secb, .sband h1.h2x.secb{font-size:18px!important;white-space:normal!important;padding:0!important;margin:0!important;text-align:center;position:static!important;transform:none!important;width:auto!important}
  .rk td,.rk th{font-size:12px}
 }
+
+h1.h2x,h1.h3x{font-weight:700}
